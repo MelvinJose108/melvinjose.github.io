@@ -155,3 +155,7 @@
   caption: "Transfer of Tax Losses: the 75% must hold from day one of the loss year (CTP014)"
   topic: "Corporate Tax"
   post: /guides/uae-transfer-tax-losses-75-percent-ownership/
+- image: /assets/images/e-invoicing/vg-fields.webp
+  caption: "VAT Group members: group TRN on the invoice, member TIN and Peppol ID on the network"
+  topic: "E-Invoicing"
+  post: /guides/uae-e-invoicing-vat-group-trn-tin-onboarding/
