@@ -4,7 +4,7 @@
   <h2 id="li-h">From LinkedIn</h2>
   <p class="li-lede">Short takes on UAE tax and audit, posted on LinkedIn first.</p>
   <div class="li-grid">
-{% endunless %}  {% for p in posts %}{% assign url = 'https://www.linkedin.com/feed/update/' | append: p.urn | append: '/' %}
+{% endunless %}  {% for p in posts %}{% if p.url %}{% assign url = p.url %}{% else %}{% assign url = 'https://www.linkedin.com/feed/update/' | append: p.urn | append: '/' %}{% endif %}
     <article class="li-card">
       <header class="li-head">
         {% include avatar.html cls="li-av" %}
