@@ -3,6 +3,12 @@
 # hook:   the opening lines of the post (plain text, keep it to 2-3 short lines)
 # image:  an image on this site (optional)
 # guide:  related article on this site (optional)
+- urn: "urn:li:share:7533062326741192704"
+  date: 2026-11-30
+  hook: "32 days. That's how long UAE businesses with revenue of AED 50 million or more have left before e-invoicing goes live on 1 January 2027. The deadline to appoint an Accredited Service Provider was 30 October. Many businesses met it. Fewer have done the work that has to follow."
+  image: /assets/images/e-invoicing/ei-golive-plan.webp
+  image_alt: "Six-week e-invoicing go-live readiness plan for AED 50m+ businesses"
+  guide: /guides/uae-e-invoicing-go-live-checklist/
 - urn: "urn:li:ugcPost:7530500357131726848"
   date: 2026-11-23
   hook: "A free zone client told me their Corporate Tax rate was 0%. Settled, they said. I asked one question: where does the distribution happen? The stock was sold from a warehouse outside any designated zone."
