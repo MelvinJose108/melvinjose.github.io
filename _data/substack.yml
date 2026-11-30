@@ -2,16 +2,16 @@
 # The section stays hidden while this list is empty.
 # To add a post, copy this block to the top and fill it in:
 #
-# - title: "Free zone ≠ 0%: what October's FTA guidance actually changed"
-  url: "https://melvinjoseuae.substack.com/p/free-zone-0-what-octobers-fta-guidance"
-  date: 2026-11-30
-  excerpt: "Four zone tests, six QFZP conditions, and the family foundation choice. Plus Small Business Relief now runs to 2029."
-  image: "/assets/images/free-zones/dz-cover.png"
-- title: "Post title"
+# - title: "Post title"
 #   url: "https://melvinjoseuae.substack.com/p/post-slug"
 #   date: 2026-11-17
 #   excerpt: "One or two lines from the post."
 #   image: ""          # optional: an image URL, or a path on this site like /assets/images/...
+- title: "Free zone ≠ 0%: what October's FTA guidance actually changed"
+  url: "https://melvinjoseuae.substack.com/p/free-zone-0-what-octobers-fta-guidance"
+  date: 2026-11-30
+  excerpt: "Four zone tests, six QFZP conditions, and the family foundation choice. Plus Small Business Relief now runs to 2029."
+  image: "/assets/images/free-zones/dz-cover.png"
 - title: "One return, one bill, and a 7-day trap: UAE Corporate Tax Groups"
   url: "https://melvinjoseuae.substack.com/p/one-return-one-bill-and-a-7-day-trap"
   date: 2026-11-16
