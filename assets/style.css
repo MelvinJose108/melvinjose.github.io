@@ -124,7 +124,13 @@ main.wrap{padding-top:1rem;padding-bottom:4.5rem}
 /* From LinkedIn section */
 .li-lede{color:var(--mute);margin:-.6rem 0 1.25rem}
 .li-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.25rem;align-items:start}
-.li-grid.el-two{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.li-grid.el-two{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));grid-template-rows:auto auto 1fr auto;align-items:stretch;row-gap:0}
+.el-two .li-card{display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:0}
+.el-two .li-head{min-height:72px}
+.el-two .li-head b{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.el-two .ss-logo{width:40px;height:40px;margin-left:0}
+.el-two .li-img{align-self:end}.el-two .li-img img{aspect-ratio:16/9;object-fit:cover}
+.el-two .li-foot{align-self:end}
 .li-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
 .li-head{display:flex;align-items:center;gap:.7rem;padding:1rem 1rem .5rem}
 .li-head b{display:block;font-size:.98rem}
