@@ -124,6 +124,7 @@ main.wrap{padding-top:1rem;padding-bottom:4.5rem}
 /* From LinkedIn section */
 .li-lede{color:var(--mute);margin:-.6rem 0 1.25rem}
 .li-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.25rem;align-items:start}
+.li-grid.el-two{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
 .li-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
 .li-head{display:flex;align-items:center;gap:.7rem;padding:1rem 1rem .5rem}
 .li-head b{display:block;font-size:.98rem}
