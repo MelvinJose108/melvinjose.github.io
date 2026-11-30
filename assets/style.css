@@ -650,3 +650,4 @@ html{overflow-x:clip}
 @media(max-width:900px){.ab-ph img.avatar,.ab-ph img{width:10rem!important;height:10rem!important}}
 
 .brand .bm{height:32px;width:auto;display:block}.brand .bm-d{display:none}:root[data-theme=dark] .brand .bm-l{display:none}:root[data-theme=dark] .brand .bm-d{display:block}
+.li-grid.el-two:has(> :only-child){grid-template-columns:minmax(0,560px)}

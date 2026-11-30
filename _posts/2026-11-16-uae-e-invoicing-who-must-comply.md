@@ -19,7 +19,7 @@ faq:
     a: "No. B2C supplies are excluded. You keep issuing normal VAT invoices or receipts to consumers."
 ---
 
-The question I hear most about e-invoicing is "does this even apply to us?" Usually it comes from businesses that aren't VAT registered, or that only invoice group companies. The Ministry of Finance answers most of it in the **UAE Electronic Invoicing Guidelines**, now at version 2.1 (25 November 2026).
+The question we hear most about e-invoicing is "does this even apply to us?" Usually it comes from businesses that aren't VAT registered, or that only invoice group companies. The Ministry of Finance answers most of it in the **UAE Electronic Invoicing Guidelines**, now at version 2.1 (25 November 2026).
 
 Short answer: if you do business in the UAE, assume you're in scope until you find a specific exclusion.
 

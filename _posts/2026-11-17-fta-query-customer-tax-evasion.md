@@ -20,7 +20,7 @@ faq:
 
 You can file every VAT return correctly and still get a letter from the FTA, because of something one of your customers did.
 
-This is a case from my practice, with the client's details left out.
+This is a case from our practice, with the client's details left out.
 
 ### What happened
 
@@ -81,4 +81,4 @@ This case was about sales. On purchases, the bar has risen: since 1 October 2026
 
 The other case in this pair: [a bank that compared VAT returns with bank credits]({% post_url 2026-11-17-bank-credits-vs-vat-returns-facility-renewal %}).
 
-**Had a similar request?** [Ask me about it]({{ '/contact/' | relative_url }}).
+**Had a similar request?** [Ask us about it]({{ '/contact/' | relative_url }}).

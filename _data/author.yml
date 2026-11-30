@@ -1,26 +1,14 @@
-name: Melvin Jose
-initials: MJ
-title: Senior Audit Executive
-city: Ajman
-linkedin: https://www.linkedin.com/in/melvin-jose-
+name: The UAE Ledger
+initials: UL
+title: UAE tax guides
+city: UAE
+logo: /assets/brand/icon-192.png
+linkedin: https://www.linkedin.com/company/the-uae-ledger/
 substack: https://melvinjoseuae.substack.com
-bio: "Melvin is a Chartered Accountant finalist with 6+ years in audit and tax across the UAE and India. He leads Corporate Tax, VAT and audit engagements for Free Zone and mainland businesses, and writes The UAE Ledger to explain the rules in plain English."
-expertise:
-  - UAE Corporate Tax
-  - VAT compliance and refunds
-  - FTA representation
-  - Statutory audit and IFRS reporting
-  - E-invoicing
-  - Transfer pricing reports
-photo: /assets/images/melvin-jose.webp
-photo_small: /assets/images/melvin-jose-160.webp
-photo_jpg: /assets/images/melvin-jose.jpg
-credential: Chartered Accountant finalist
-# Shown in the proof strip on the home page. Keep in line with the About page.
+bio: "The UAE Ledger publishes plain-English guides on UAE VAT, Corporate Tax, e-invoicing and audit. Every guide is built from the official FTA or Ministry of Finance source, names it, and shows when it was last reviewed."
+# Shown in the proof strip on the home page.
 stats:
-  - value: "200+"
-    label: Corporate Tax engagements delivered
-  - value: "AED 3m+"
-    label: in VAT refunds supported
-  - value: "6+ years"
-    label: in audit and tax, UAE and India
+  - value: "6"
+    label: free compliance tools
+  - value: "4"
+    label: "topics: VAT, Corporate Tax, E-Invoicing and Audit"

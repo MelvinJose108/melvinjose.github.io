@@ -35,7 +35,7 @@ description: "Short answers to common questions on UAE VAT, Corporate Tax Groups
     </section>
     {% endfor %}
     <section class="fq-sec" id="about-the-site">
-      <header><span class="fq-tag">About the site</span><a href="{{ '/about/' | relative_url }}">About Melvin →</a></header>
+      <header><span class="fq-tag">About the site</span><a href="{{ '/about/' | relative_url }}">About The UAE Ledger →</a></header>
       {% for f in site.data.site_faq %}<details class="fq"><summary><span class="fq-q">{{ f.q }}</span><span class="fq-ic" aria-hidden="true"></span></summary><div class="fq-a"><p>{{ f.a }}</p></div></details>{% endfor %}
     </section>
     <div class="fq-none" id="fq-none" hidden><p>No question matches that yet.</p><a class="btn" href="{{ '/contact/' | relative_url }}">Ask it, and it may become the next guide</a></div>

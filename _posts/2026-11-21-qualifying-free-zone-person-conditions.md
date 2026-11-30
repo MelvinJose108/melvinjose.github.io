@@ -25,7 +25,7 @@ faq:
     a: "The test is on the company, not the zone. The zone must be a Free Zone for Corporate Tax purposes, which your free zone authority can confirm, and the company must then meet the QFZP conditions itself."
 ---
 
-"We're in a free zone, so we pay 0%." It's the most common Corporate Tax assumption I see, and it's wrong more often than people expect.
+"We're in a free zone, so we pay 0%." It's the most common Corporate Tax assumption we see, and it's wrong more often than people expect.
 
 The 0% rate belongs to a **Qualifying Free Zone Person (QFZP)**, not to the licence or the zone. A company has to earn it by meeting every condition, in every tax period. And the 0% only applies to **Qualifying Income**. Anything else it earns is taxed at 9%.
 
