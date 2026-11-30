@@ -33,19 +33,19 @@ description: "Plain-English guides and updates on UAE Corporate Tax, VAT, e-invo
       <a href="{{ '/gratuity/' | relative_url }}">Gratuity calculator</a></p>
     <div class="cta"><a class="btn" href="{{ '/guides/' | relative_url }}">Browse all {{ gcount }} guides</a><a class="btn ghost" href="{{ '/tools/' | relative_url }}">Use the free tools</a></div>
   </div>
-  <aside class="hcard" aria-label="About the author and latest guides">
+  <aside class="hcard" aria-label="Latest guides">
     <div class="hc-me">
       {% include avatar.html cls="big" big=true eager=true %}
-      <div><h2>{{ a.name }}</h2><p>{{ a.title }}, {{ a.city }}<br>{{ a.credential }}</p></div>
+      <div><h2>{{ a.name }}</h2><p>Plain-English UAE tax guides<br>Checked against the official source</p></div>
     </div>
     <p class="hc-h">Latest guides</p>
     <ol class="hc-list">{% for g in site.posts limit:3 %}{% assign t = site.data.topics | where: "name", g.topic | first %}
       <li><a href="{{ g.url | relative_url }}"><span class="hc-t t-{{ t.slug }}">{{ g.topic }}</span><b>{{ g.title | split: ':' | first | split: '?' | first }}</b><time datetime="{{ g.date | date_to_xmlschema }}">{{ g.date | date: "%-d %b" }}</time></a></li>{% endfor %}
     </ol>
-    <p class="hc-foot"><a href="{{ '/about/' | relative_url }}">About me</a><a href="{{ a.linkedin }}" rel="noopener" target="_blank">LinkedIn</a><a href="{{ '/follow/' | relative_url }}">Get new guides by email</a></p>
+    <p class="hc-foot"><a href="{{ '/about/' | relative_url }}">About</a><a href="{{ a.linkedin }}" rel="noopener" target="_blank">LinkedIn</a><a href="{{ '/follow/' | relative_url }}">Get new guides by email</a></p>
   </aside>
 </section>
-<ul class="proof" aria-label="Experience">
+<ul class="proof" aria-label="At a glance">
   {% for s in a.stats %}<li><b>{{ s.value }}</b><span>{{ s.label }}</span></li>{% endfor %}
   <li><b>{{ gcount }}</b><span>guides, each linked to the official source</span></li>
 </ul>
@@ -73,13 +73,13 @@ description: "Plain-English guides and updates on UAE Corporate Tax, VAT, e-invo
   <h2 id="el-h">Elsewhere</h2>
   <p class="li-lede">Shorter takes on LinkedIn, and longer notes in the newsletter.</p>
   <div class="li-grid el-two">
-    {% include linkedin-posts.html limit=1 bare=true %}
+    
     {% include substack-posts.html limit=1 bare=true %}
   </div>
   <p class="more"><a href="{{ a.linkedin }}" target="_blank" rel="noopener">Follow on LinkedIn →</a>{% if site.newsletter_url and site.newsletter_url != "" %} &nbsp;·&nbsp; <a href="{{ site.newsletter_url }}" target="_blank" rel="noopener">Subscribe on Substack →</a>{% endif %}</p>
 </section>
 {% endif %}
 <section class="band">
-  <div><h2>Stuck on a UAE tax question?</h2><p>Send it in. I read every message and reply personally.</p></div>
+  <div><h2>Stuck on a UAE tax question?</h2><p>Send it in. Every message is read and answered.</p></div>
   <div class="band-cta"><a class="btn" href="{{ '/contact/' | relative_url }}">Ask a question</a>{% if site.newsletter_url and site.newsletter_url != "" %}<a class="btn ghost" href="{{ site.newsletter_url }}" target="_blank" rel="noopener">Get guides by email</a>{% endif %}</div>
 </section>

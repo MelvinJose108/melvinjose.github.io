@@ -1,14 +1,14 @@
 ---
 layout: default
 title: Contact
-seo_title: "Contact Melvin Jose: UAE Tax and Audit Questions"
-description: "Send a question about UAE VAT, Corporate Tax, e-invoicing or audit to Melvin Jose, Senior Audit Executive in Ajman."
+seo_title: "Ask a UAE Tax Question"
+description: "Send a question about UAE VAT, Corporate Tax, e-invoicing or audit to The UAE Ledger."
 permalink: /contact/
 ---
 {% assign au = site.data.author %}
 <div class="post contact">
   <h1 class="pagetitle">Ask a question</h1>
-  <p class="deck">Questions about UAE VAT, Corporate Tax, e-invoicing or audit, or feedback on a guide. I read every message and reply personally, usually within two working days.</p>
+  <p class="deck">Questions about UAE VAT, Corporate Tax, e-invoicing or audit, or feedback on a guide. Every message is read and answered, usually within two working days.</p>
 
   <form id="cform" class="cform" action="https://api.web3forms.com/submit" method="POST">
     <input type="hidden" name="access_key" value="{{ site.web3forms_key }}">
@@ -39,7 +39,7 @@ permalink: /contact/
     <p id="cstatus" class="cstatus" role="status" aria-live="polite"></p>
   </form>
 
-  <p class="small alt">Prefer LinkedIn? <a href="{{ au.linkedin }}" target="_blank" rel="noopener">Message me there</a>.</p>
+  <p class="small alt">Prefer LinkedIn? <a href="{{ au.linkedin }}" target="_blank" rel="noopener">Message The UAE Ledger page</a>.</p>
 </div>
 <script>
 (function(){
@@ -55,7 +55,7 @@ f.addEventListener('submit',function(e){
      if(j.success){f.reset();s.className='cstatus ok';s.textContent='Thanks, your message has been sent. I’ll reply by email.'}
      else{throw new Error(j.message||'error')}
    })
-   .catch(function(){s.className='cstatus bad';s.innerHTML='Sorry, that didn’t send. Please try again, or message me on <a href="{{ au.linkedin }}">LinkedIn</a>.'})
+   .catch(function(){s.className='cstatus bad';s.innerHTML='Sorry, that didn’t send. Please try again, or message us on <a href="{{ au.linkedin }}">LinkedIn</a>.'})
    .finally(function(){b.disabled=false;b.textContent='Send message'});
 });
 })();

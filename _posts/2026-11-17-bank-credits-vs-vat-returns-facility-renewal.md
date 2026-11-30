@@ -18,7 +18,7 @@ faq:
 
 Banks used to look at your audited accounts. Many now also look at your VAT returns, and compare them with the money going into your account.
 
-This is a case from my practice, with the client's details left out.
+This is a case from our practice, with the client's details left out.
 
 ### What happened
 
@@ -82,4 +82,4 @@ Your auditor runs the same test at year end: see [what your auditor actually tes
 
 The other case in this pair: [the FTA query that followed a customer's tax evasion]({% post_url 2026-11-17-fta-query-customer-tax-evasion %}).
 
-**Facing the same question from your bank?** [Ask me about it]({{ '/contact/' | relative_url }}).
+**Facing the same question from your bank?** [Ask us about it]({{ '/contact/' | relative_url }}).

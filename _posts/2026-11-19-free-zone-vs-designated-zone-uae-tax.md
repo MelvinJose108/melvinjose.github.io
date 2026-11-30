@@ -20,7 +20,7 @@ faq:
     a: "It stops being a Qualifying Free Zone Person from the start of that tax period and for the next four tax periods."
 ---
 
-"We're in a free zone, so we're fine." I hear it often. For tax, it doesn't settle much.
+"We're in a free zone, so we're fine." We hear it often. For tax, it doesn't settle much.
 
 On 2 October 2026 the FTA published **Public Clarification TAXP010, Free Zones and Designated Zones for Tax Purposes**. Its point is simple: Corporate Tax, VAT and Excise Tax each define these zones differently, and **you must check your location against each law separately.**
 
