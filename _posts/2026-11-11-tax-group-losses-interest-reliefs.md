@@ -82,7 +82,7 @@ A Tax Group can transfer losses to another Taxable Person, including another Tax
 - **Example 22:** A owns 100% of B, B owns 100% of C, and C owns 80% of X, the Parent of Group 2. 100% × 80% = **80%**, so the loss can be transferred.
 - **Variation:** B owns 95% of C, and C owns 77% of X. 95% × 77% = **73.15%**, so no transfer.
 
-The ownership has to hold from the start of the year the loss arose to the end of the year it's used. In Example 23, replacing Group 1's Parent partway through the year breaks that.
+The ownership has to hold from the start of the year the loss arose to the end of the year it's used. In Example 23, replacing Group 1's Parent partway through the year breaks that. The FTA has since confirmed in CTP013 and CTP014 that the 75% must sit with **one** owner, not several added together, and that a company bought or set up mid-year can't swap losses for that year: [moving tax losses between companies]({% post_url 2026-11-30-uae-transfer-tax-losses-75-percent-ownership %}).
 
 ### What to do with your losses
 
