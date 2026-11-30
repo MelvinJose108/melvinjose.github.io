@@ -1,29 +1,12 @@
 # LinkedIn posts shown on the home page, newest first. The home page shows the first 3.
+# url:    link to the post (or use urn)
 # urn:    from LinkedIn's "Embed this post" code (urn:li:share:... or urn:li:activity:...)
 # hook:   the opening lines of the post (plain text, keep it to 2-3 short lines)
 # image:  an image on this site (optional)
 # guide:  related article on this site (optional)
-- urn: "urn:li:share:7533062326741192704"
+- url: "https://www.linkedin.com/company/the-uae-ledger/posts/"
   date: 2026-11-30
-  hook: "32 days. That's how long UAE businesses with revenue of AED 50 million or more have left before e-invoicing goes live on 1 January 2027. The deadline to appoint an Accredited Service Provider was 30 October. Many businesses met it. Fewer have done the work that has to follow."
-  image: /assets/images/e-invoicing/ei-golive-plan.webp
-  image_alt: "Six-week e-invoicing go-live readiness plan for AED 50m+ businesses"
-  guide: /guides/uae-e-invoicing-go-live-checklist/
-- urn: "urn:li:ugcPost:7530500357131726848"
-  date: 2026-11-23
-  hook: "A free zone client told me their Corporate Tax rate was 0%. Settled, they said. I asked one question: where does the distribution happen? The stock was sold from a warehouse outside any designated zone."
-  image: /assets/images/free-zones/dz-distribution.webp
-  image_alt: "Conditions for distribution to be a Qualifying Activity: in or from a Corporate Tax Designated Zone"
-  guide: /guides/free-zone-vs-designated-zone-uae-tax/
-- urn: "urn:li:share:7527977948612759558"
-  date: 2026-11-16
-  hook: "The FTA's Tax Group guide has an example every group finance team should read twice. A parent owns 100% of a subsidiary. On 1 October, 10% of the shares go to a third party. On 8 October, they come back. Seven days at 90%."
-  image: /assets/images/tax-groups/tg3-whole-period.webp
-  image_alt: "FTA Example 12: seven days below 95% takes the subsidiary out of the Tax Group for the whole year"
-  guide: /guides/tax-group-joining-leaving-timing-rules/
-- urn: "urn:li:share:7525509105244098560"
-  date: 2026-11-09
-  hook: "A client asked me to look over their VAT return before filing. Twenty minutes, they said. Figures tied to the ledger. Then I ran the supplier TRNs through the FTA verification tool, one by one. One didn't verify. Input VAT had been claimed on that supplier for three quarters."
-  image: /assets/images/fta-decision-13/li-trn-check.webp
-  image_alt: "Illustrative pre-filing check: one supplier TRN fails FTA verification after input VAT was claimed on it for three quarters"
-  guide: /guides/supplier-verification-identity-premises-red-flags/
+  hook: "One VAT Group. Five companies. One TRN. How many e-invoicing identities do they need? Five."
+  image: /assets/images/e-invoicing/vg-fields.webp
+  image_alt: "VAT Group e-invoicing fields: group TRN on the invoice, each member's own TIN and Peppol ID"
+  guide: /guides/uae-e-invoicing-vat-group-trn-tin-onboarding/
