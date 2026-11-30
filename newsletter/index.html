@@ -61,6 +61,17 @@ permalink: /newsletter/
   </ol>
 </div></section>
 
+{% if site.data.substack.size > 0 %}<section class="lp-sec"><div class="lp-w lp-two">
+  <div>
+    <p class="lp-k">Past issues</p>
+    <h2>Read previous issues</h2>
+    <p class="lp-muted">Every issue sent so far. Each one opens on Substack.</p>
+  </div>
+  <ol class="lp-recent">{% for p in site.data.substack %}
+    <li><a href="{{ p.url }}" target="_blank" rel="noopener"><span class="lp-tag">Issue</span><b>{{ p.title }}</b><time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: "%-d %b %Y" }}</time></a></li>{% endfor %}
+  </ol>
+</div></section>
+
 <section class="lp-sec"><div class="lp-w lp-two">
   <div class="lp-me"><img src="{{ a.photo | relative_url }}" alt="{{ a.name }}" width="400" height="400" loading="lazy"></div>
   <div>
