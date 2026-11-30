@@ -70,7 +70,7 @@ permalink: /newsletter/
   <ol class="lp-recent">{% for p in site.data.substack %}
     <li><a href="{{ p.url }}" target="_blank" rel="noopener"><span class="lp-tag">Issue</span><b>{{ p.title }}</b><time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: "%-d %b %Y" }}</time></a></li>{% endfor %}
   </ol>
-</div></section>
+</div></section>{% endif %}
 
 <section class="lp-sec"><div class="lp-w lp-two">
   <div class="lp-me"><img src="{{ a.photo | relative_url }}" alt="{{ a.name }}" width="400" height="400" loading="lazy"></div>
