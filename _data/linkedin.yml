@@ -4,7 +4,7 @@
 # hook:   the opening lines of the post (plain text, keep it to 2-3 short lines)
 # image:  an image on this site (optional)
 # guide:  related article on this site (optional)
-- url: "https://www.linkedin.com/company/the-uae-ledger/posts/"
+- url: "https://www.linkedin.com/feed/update/urn:li:activity:7533098674898464768/"
   date: 2026-11-30
   hook: "One VAT Group. Five companies. One TRN. How many e-invoicing identities do they need? Five."
   image: /assets/images/e-invoicing/vg-fields.webp
