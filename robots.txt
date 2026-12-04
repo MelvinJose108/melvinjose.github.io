@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://camelvinjose.com/sitemap.xml
+Sitemap: https://theuaeledger.com/sitemap.xml
